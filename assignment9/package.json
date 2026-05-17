@@ -1,0 +1,9 @@
+{
+  "name": "sticky-notes",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  }
+}
